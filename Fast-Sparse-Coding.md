@@ -12,5 +12,5 @@ We turn the problem of the [Sparse Dictionary Learning](https://en.wikipedia.org
 
 here, for convenience, we designated through ![](http://quicklatex.com/cache3/1d/ql_eb379176601429b6bda7dd02335ed61d_l3.png) the set of all weighting coefficients and through ![](http://quicklatex.com/cache3/0a/ql_38541a0a76726804e7a9782cb5014b0a_l3.png) the set of all samples. These sets and the dictionary ![](http://quicklatex.com/cache3/f5/ql_8d3dc7b17da5b6389f52e0cd0da3f5f5_l3.png) are represented as matrices with the following dimensions:
 
-<p align="center"><img src="http://www.project-10.de/forum/download/file.php?id=148&mode=view" width="80%"></p>
+<p align="center"><img src="http://www.project-10.de/forum/download/file.php?id=149&mode=view"></p>
 
