@@ -18,5 +18,13 @@ Please note, that the sets ![](http://quicklatex.com/cache3/1d/ql_eb379176601429
 
 # Method
 
+As the minimization problem described above can be solved with respect to either dictionary ![](http://quicklatex.com/cache3/f5/ql_8d3dc7b17da5b6389f52e0cd0da3f5f5_l3.png) or features ![](http://quicklatex.com/cache3/55/ql_26b8f3fa40a513fbbf5182f1c0663655_l3.png) while the other one of the two is fixed, most of the algorithms are based on the idea of iteratively updating one and the other:
+
+<p align="center"><img src="http://quicklatex.com/cache3/db/ql_327336bc8b31ffe1279d0a53d754d6db_l3.png"></p>
+
+There has been developed a number of algorithms to solve it, but let us concentrate on the [Gradient descent](https://en.wikipedia.org/wiki/Gradient_descent) algorithm, implemented in the DGM C++ library: 
+* [SparseDictionary.h](https://github.com/Project-10/DGM/blob/master/modules/FEX/SparseDictionary.h)
+* [SparseDictionary.cpp](https://github.com/Project-10/DGM/blob/master/modules/FEX/SparseDictionary.cpp) 
+
 ## Gradient Descent
 
