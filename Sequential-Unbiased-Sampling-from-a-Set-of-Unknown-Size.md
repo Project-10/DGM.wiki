@@ -13,8 +13,8 @@ for i <- 0 to |A| - 1
 
 This algorithm guaranties that each element **s** from set **S** has probability **p = |A| / |S|** to be selected to the subset **A**. 
 
-### Sequential sampling
-The algorithm above implies simultaneous storage in memory **|A| + |S|** elements. For sake of reducing the memory consumption we propose an approximate _sequential_ sampling algorithm, which needs to keep in memory only **|A|** elements:
+### Reservoir sampling
+The algorithm above implies simultaneous storage in memory **|A| + |S|** elements. For sake of reducing the memory consumption we propose using the [Algorithm R](https://en.wikipedia.org/wiki/Reservoir_sampling), which needs to keep in memory only **|A|** elements:
 
 ```{r, eval = FALSE}
 i <- 0
@@ -22,10 +22,10 @@ while samples s
     if i < |A|
         A[i] <- s
     else
-        if rand(0, i) < |A|
-            k <- rand(0, |A| - 1)
+        k <- random(0, i)
+        if k < |A|
             A[k] <- s
    i <- i + 1
 ```
 
-here function **rand(a, b)** returns a random integer number from the closed interval **[a; b]**. Since usually **|A| << |S|**, the proposed sampling algorithm allows for significant memory saving.
+here function **random(0, i)** returns a random integer number from the closed interval **[0; i]**. Since usually **|A| << |S|**, the proposed sampling algorithm allows for significant memory saving.
