@@ -1,7 +1,7 @@
 # DGM Change Logs
 
 ## version: 1.5.1
-__December 2016_
+_December 2016_
 
 ### DGM module
 - Support of the Multi-Layer graphical models: [class CGraphLayered](http://research.project-10.de/dgm/doc/a00039.html)
