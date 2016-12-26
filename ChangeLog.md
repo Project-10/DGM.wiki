@@ -3,6 +3,30 @@
 ## version: 1.5.1
 __December 2016_
 
+### DGM module
+- Support of the Multi-Layer graphical models: [class CGraphLayered](http://research.project-10.de/dgm/doc/a00039.html)
+- Block training for the Edges: [CTrainEdge::addFeatureVecs()](http://research.project-10.de/dgm/doc/a00070.html#a33aa8ab68d7596bf10fcc697742c4745) and Links: [CTrainLink::addFeatureVec()](http://research.project-10.de/dgm/doc/a00075.html#aad578576e6fd74adc18fbea0f9918b66)
+- Edge groups were introduced: [defineEdgeGroup()](http://research.project-10.de/dgm/doc/a00039.html#ac973d40de9d6d6868c12662b977dcefd), [setGroupPot()](http://research.project-10.de/dgm/doc/a00039.html#a632d0caa7ab9499c5fefc15432d315f2)
+- New functions in the [IGraph](http://research.project-10.de/dgm/doc/a00094.html) class interface: [isEdgeExists()](http://research.project-10.de/dgm/doc/a00091.html#adf2e0666a50c6e4d3fab703eb8d0e2f2), [isEdgeArc()](http://research.project-10.de/dgm/doc/a00091.html#ac880f2598cb554113b8b077d4d39f461) and [isArcExists()](http://research.project-10.de/dgm/doc/a00091.html#a8524cf98cabf94ae13db3a8775dded14)
+- New tutorial in solving __stereo correspondance__ problem: [Demo Stereo](http://research.project-10.de/dgm/doc/a00010.html)
+- The __maxSamples__ functionality is enabled for the CTrainNodeMsRF and CTrainNodeCvGMM classes and deeply revised for the CTrainNodeCvRF class. Memory consumption is reduced
+- New flag __doClean__: [ITrain::train(bool __doClean__)](http://research.project-10.de/dgm/doc/a00094.html#a06cc8e7e781de6d80d691677be164f6d), allowing to automatic deletion of the training data after the training
+- New [Average Precision](http://research.project-10.de/dgm/doc/a00265.html#ga4c0da3ced29c7e3b68c8fa645b8f1d4f) evaluation method is added
+- Bug in parallel::gemm() was fixed
+- Bug (memory leakage) in CTrainNode::addFeatureVec() was fixed 
+- Bug in destructors of CTrainNodeCvRF and CTrainNodeCvGMM was fixed
+
+### FEX module
+- Extraction of the [_global_ features](http://research.project-10.de/dgm/doc/a00268.html) was introduced 
+- New [_global_ namespace](http://research.project-10.de/dgm/doc/a00249.html), collecting methods for the global features extraction
+- New [_colorspaces_ namespace](http://research.project-10.de/dgm/doc/a00254.html), collecting methods for color representation in different color spaces
+- New [SIFT feature](http://research.project-10.de/dgm/doc/a00065.html) extractor
+- New [CCommonFeatureExtractor::autoContrast()](http://research.project-10.de/dgm/doc/a00026.html#ac3366b1e1e84860b2272968658e41879) and [CCommonFeatureExtractor::thresholding()](http://research.project-10.de/dgm/doc/a00026.html#ad11e278608cbbd0e149062507817666b) auxiliary functions
+
+### VIS module
+- OpenGL 3D Graph Visualizer: [showGraph3D()](http://research.project-10.de/dgm/doc/a00269.html#ga43f69d462451d11e272710f37fb7db61) with user interaction
+- The user interaction was also added to the histogram viewer: [CMarkerHistogram::showHistogram()](http://research.project-10.de/dgm/doc/a00052.html#ae88b6ea840eb7e785b42d81fc59a9a37)
+
 ## version: 1.5.0
 _September 2016_
 
