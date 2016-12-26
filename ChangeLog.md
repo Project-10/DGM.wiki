@@ -13,7 +13,7 @@ _August 2016_
 
 ### FEX module
 * new Hue-Saturation-Value feature
-* new [Sparse Coding]() feature
+* new [Sparse Coding](Editing Fast Sparse Coding Features) feature
 
 ### Other
 * documentation update
