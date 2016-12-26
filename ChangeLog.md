@@ -1,8 +1,9 @@
 # DGM Change Logs
 
-## version:1.4.2
+## version: 1.4.2
 _August 2016_
 
+### DGM module
 * new [CInfer::getConfidence()](http://research.project-10.de/dgm/doc/a00041.html#a9dbd0becd2c12100dafb762ed5d26106)
 * new [CInferTRW](http://research.project-10.de/dgm/doc/a00046.html) (*DGM* **inference** implementation instead of *Microsoft Research* **decoding** implementation)
 * new [CGraphLayered::marginalize()](http://research.project-10.de/dgm/doc/a00038.html#ab3d2f304f516e1ea4822dd936412214d)
@@ -11,8 +12,8 @@ _August 2016_
 * Bug fixing in the Microsoft Sherwood library and enabling the parallel implementation for [CTrainNodeMsRF](http://research.project-10.de/dgm/doc/a00088.html) class
 
 ### FEX module
-* new [Hue-Saturation-Value](http://research.project-10.de/dgm/doc/a00040.html) feature
-* new [Sparse Coding](http://research.project-10.de/dgm/doc/a00072.html) feature
+* new Hue-Saturation-Value feature
+* new [Sparse Coding]() feature
 
 ### Other
 * documentation update
