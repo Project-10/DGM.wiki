@@ -60,3 +60,46 @@ using namespace DirectGraphicalModels::fex;
 	sc.save("D:\\Dictionaries\\dictionary_1024.dic");
 	...
 ```
+
+## Feature Extraction
+```c++
+	char str[256];
+
+	CSparseDictionary sDictionary;
+	sDictionary.load("D:\\Projects\\DGM\\etc\\scdictionaries\\dictionary_256_7.dic");
+	Mat dictionary = sDictionary.getDictionary();
+	int r = (sDictionary.getBlockSize() - 1) / 2;
+
+	for (int m = 20; m <= 21; m++) {
+		for (int i = 1; i <= 10; i++) {
+			for (int a = 1; a < 12; a++) {
+				int angle = a * 30;
+
+				sprintf(str, "D:\\Data\\EMDS4\\Original_EM_Images\\t4-g%02d-%02d-%d.png", m, i, angle);
+				printf("%s\n", str);
+				Mat img = imread(str);
+
+				vec_mat_t vFeatures = CSparseCoding::get_v(img, dictionary, sqNeighbourhood(r));
+
+				Mat empty(img.size(), CV_8UC1, Scalar(0));
+				while (vFeatures.size() % 3 != 0) vFeatures.push_back(empty);
+
+				sprintf(str, "D:\\Data\\EMDS4\\Original_EM_Images\\t4-g%02d-%02d-%d_256", m, i, angle);
+				_mkdir(str);
+
+				int j = 0;
+				for (size_t f = 0; f < vFeatures.size(); f += 3) {
+					vec_mat_t::const_iterator first = vFeatures.begin() + f;
+					vec_mat_t::const_iterator last = vFeatures.begin() + f + 3;
+					vec_mat_t tmpVec(first, last);
+					Mat tmpImg;
+					merge(tmpVec, tmpImg);
+
+					sprintf(str, "D:\\Data\\EMDS4\\Original_EM_Images\\t4-g%02d-%02d-%d_256\\t4-g%02d-%02d-fv%04d.bmp", m, i, angle, m, i, j);
+					imwrite(str, tmpImg);
+					j++;
+				}
+			} // a
+		} // i
+	} // m
+```
