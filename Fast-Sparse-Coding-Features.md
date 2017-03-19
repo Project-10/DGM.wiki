@@ -28,3 +28,35 @@ There has been developed a number of algorithms to solve it, but let us concentr
 
 ## Gradient Descent
 
+# Code
+## Dictionary training
+```c++
+using namespace DirectGraphicalModels;
+using namespace DirectGraphicalModels::fex;
+
+	...
+	Mat img = imread("D:\\Data\\SparseCoding\\test_img_org_00.jpg", 0);
+	CSparseCoding sc(img);
+
+	Mat X;
+	char  fileName[256];
+
+	for (int i = 0; i < 100 /*438*/; i++) {
+		printf("%d\n", i);
+		sprintf(fileName, "D:\\Data\\SparseCoding\\test_img_org_%02d.jpg", i);
+		Mat _img = imread(fileName, 0);
+		if (_img.empty()) continue;
+		Mat _X = CSparseDictionary::img2data(_img, 15);
+		if (!_X.empty()) {
+			if (X.empty()) _X.copyTo(X);
+			X.push_back(Mat(_X));
+		}
+	} // i
+
+	//X = CSparseDictionary::img2data(img, 7);
+	printf("nSamples = %d\n", X.rows);
+	parallel::shuffleRows(X);					
+	sc.train(X, 1024, 2000, 1000);
+	sc.save("D:\\Dictionaries\\dictionary_1024.dic");
+	...
+```
