@@ -1,5 +1,11 @@
 # DGM Change Logs
 
+## version: 1.5.2
+_June 2017_
+
+### DGM module
+### FEX module
+
 ## version: 1.5.1
 _December 2016_
 
