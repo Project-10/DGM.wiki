@@ -3,8 +3,29 @@
 ## version: 1.5.2
 _June 2017_
 
-### DGM module
-### FEX module
+The library now has DGMConfig.cmake files to be easily integrated in other projects with CMake
+
+### DGM Module
+- New advanced tutorial [_"Demo Random Model"_](http://research.project-10.de/dgmdoc/a00985.html) was added
+- Tutorials [_"Demo Train"_](http://research.project-10.de/dgmdoc/a00984.html) and [_"Demo Visualization"_](http://research.project-10.de/dgmdoc/a00988.html) were updated
+- New unary classifier [CTrainNodeKNN](http://research.project-10.de/dgmdoc/a00868.html) was added
+- Support for partition function in [getNodePotentials(..., __float Z__)](http://research.project-10.de/dgmdoc/a00828.html#a48f7735dec06926cf60d6554eee86990) methods was added
+- New namespaces, containing useful in classification functions:
+    - [Timer](http://research.project-10.de/dgmdoc/a00619.html) for estimation the efficiency of methods
+    - [Serialize](http://research.project-10.de/dgmdoc/a00618.html) for easy saving and loading OpenCV containers
+- New undelying classes:
+    - [CSamplesAccumulator](http://research.project-10.de/dgmdoc/a00796.html), for accumulating the training samples in memory
+    - [CKDTree](http://research.project-10.de/dgmdoc/a00748.html) and [CKDNode](http://research.project-10.de/dgmdoc/a00744.html), implementing k-d tree data structure for efficient search of the nearest neighbors in the feature space
+- Parallel implementation of sample sorting algorithm [parallel::sortRows()](http://research.project-10.de/dgmdoc/a00615.html#a475694bfdfef0543e269666ecc7cbab3)
+- GPU-based implementation of matrix multiplication calculation
+- [CTrainNodeCvRF::calculateNodePotentials()](http://research.project-10.de/dgmdoc/a00828.html#abee770e2b204697090fc37eeb8dfa872) now normalizes potentials
+- New block processing (compact notation) for image per-pixel classification: 
+    - __CV_32FC(nStates)__ = [CTrainNode::getNodePotentials](http://research.project-10.de/dgmdoc/a00828.html#a2439881e47e912cd672bbe2cf6f688a2)( __CV_8UC(nFeatures)__ ) and
+    - [CGraphExt::setNodes](http://research.project-10.de/dgmdoc/a00684.html#a8bd57164c5c5958b1bb7ed49ae3a480e)( __CV_32FC(nStates)__ )
+- __CGraphLayered::fillNodes()__ is deprecated
+
+### FEX Module
+- Support of the 16-bit data for Sparse Coding features
 
 ## version: 1.5.1
 _December 2016_
