@@ -3,6 +3,22 @@
 ## version: 1.5.3
 _December 2017_
 
+In this update three new unary classifiers appear and the [Google Test](https://github.com/google/googletest) framework is incorporated into the DGM library. In order to use it with Visual Studio please use this [Google Test Adapter](https://marketplace.visualstudio.com/items?itemName=ChristianSoltenborn.GoogleTestAdapter).
+
+### DGM Module
+- Three new unary classifiers were added:
+    - OpenCV Artificial Neural Network: [CTrainNodeCvANN](http://research.project-10.de/dgmdoc/a00848.html)
+    - OpenCV _k_-Nearest Neighbors: [CTrainNodeCvKNN](http://research.project-10.de/dgmdoc/a00868.html)
+    - OpenCV Support Vector Machine: [CTrainNodeCvSVM](http://research.project-10.de/dgmdoc/a00884.html) (beta version)
+- Unary classifier [CTrainNodeKNN](http://research.project-10.de/dgmdoc/a00904.html) was optimized for speed and now is **2.3** times faster than in v.1.5.2
+- Unary classifier [CTrainNodeGMM](http://research.project-10.de/dgmdoc/a00896.html) was deeply revised:
+   - Bug [_"CKDGauss: Compound Plus Operator error"_](https://github.com/Project-10/DGM/issues/4) was fixed
+   - Bug in CTrainNodeGMM::getDivergence() was fixed
+- Bug [_"CTrainNodeCvRF: serialization problem"_](https://github.com/Project-10/DGM/issues/8) was fixed in new OpenCV v.3.4.0
+- Documentation for [Average Precision](http://research.project-10.de/dgmdoc/a00622.html#ga4c0da3ced29c7e3b68c8fa645b8f1d4f) was updated
+
+
+
 ## version: 1.5.2
 _June 2017_
 
@@ -11,7 +27,7 @@ The library now has DGMConfig.cmake files to be easily integrated in other proje
 ### DGM Module
 - New advanced tutorial [_"Demo Random Model"_](http://research.project-10.de/dgmdoc/a00985.html) was added
 - Tutorials [_"Demo Train"_](http://research.project-10.de/dgmdoc/a00984.html) and [_"Demo Visualization"_](http://research.project-10.de/dgmdoc/a00988.html) were updated
-- New unary classifier [CTrainNodeKNN](http://research.project-10.de/dgmdoc/a00868.html) was added
+- New unary classifier [CTrainNodeKNN](http://research.project-10.de/dgmdoc/a00904.html) was added
 - Support for partition function in [getNodePotentials(..., __float Z__)](http://research.project-10.de/dgmdoc/a00828.html#a48f7735dec06926cf60d6554eee86990) methods was added
 - New namespaces, containing useful in classification functions:
     - [Timer](http://research.project-10.de/dgmdoc/a00619.html) for estimation the efficiency of methods
