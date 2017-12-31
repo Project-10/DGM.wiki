@@ -1,5 +1,8 @@
 # DGM Change Logs
 
+## version: 1.5.3
+_December 2017_
+
 ## version: 1.5.2
 _June 2017_
 
