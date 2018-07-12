@@ -1,5 +1,11 @@
 # DGM Change Logs
 
+## version: 1.6.0
+_July 2018_
+
+We are glad to present our next _big_ release of DGM, v.1.6.0, which summarizes the v.1.5.x line with further improvements and bug fixes. This is the first __cross-platform__ release: since now on the DGM library is available also for __MacOS__. 
+
+
 ## version: 1.5.3
 _December 2017_
 
