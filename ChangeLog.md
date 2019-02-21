@@ -1,5 +1,10 @@
 # DGM Change Logs
 
+## version: 1.7.0
+_February 2019_
+
+This is our grand winter release which includes dense graphical models, supports Linux, OpenCV v.4.0, C++17 and has many other new features.
+
 ## version: 1.6.0
 _July 2018_
 
