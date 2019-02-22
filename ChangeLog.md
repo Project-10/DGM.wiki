@@ -3,7 +3,14 @@
 ## version: 1.7.0
 _February 2019_
 
-This is our grand winter release which includes dense graphical models, supports Linux, OpenCV v.4.0, C++17 and has many other new features.
+This is our grand winter release which includes __dense graphical models__, supports __Linux__, __OpenCV v.4.0__, __C++17__ and has many other new features. The library interface has also undergone changes as massive refactoring was performed. The main emphasis of refactoring was on simplifying the user code needed to initialize and use the basic library classes.
+
+### Release highlights
+- DGM is now C++17 library and requires C++17-compliant compiler.
+
+### DGM Module
+
+### VIS Module
 
 ## version: 1.6.0
 _July 2018_
