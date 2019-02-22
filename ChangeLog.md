@@ -6,7 +6,11 @@ _February 2019_
 This is our grand winter release which includes __dense graphical models__, supports __Linux__, __OpenCV v.4.0__, __C++17__ and has many other new features. The library interface has also undergone changes as massive refactoring was performed. The main emphasis of refactoring was on simplifying the user code needed to initialize and use the basic library classes.
 
 ### Release highlights
+- 
 - DGM is now C++17 library and requires C++17-compliant compiler.
+- Two new tutorials:
+  - [Demo Dense](http://research.project-10.de/dgmdoc/a01846.html) tutorial, which introduces new dense graphical models.
+  - Advanced [Demo Param Estimation](http://research.project-10.de/dgmdoc/a01850.html) tutorial for using Powell search method. 
 
 ### DGM Module
 
