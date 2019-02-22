@@ -12,10 +12,13 @@ This is our grand winter release which includes __dense graphical models__, supp
 - Two new tutorials:
   - [Demo Dense](http://research.project-10.de/dgmdoc/a01846.html) tutorial, which introduces new dense graphical models.
   - Advanced [Demo Param Estimation](http://research.project-10.de/dgmdoc/a01850.html) tutorial for using Powell search method. 
-- Almost 10 new tests were added
-- Boost library was removed from the 3rdparty code. Subsequently CGraphBoos was moved to a separate branch. 
+- Almost 10 new tests were added 
 
 ### DGM Module
+- Complete (dense) graphical models were added to the model:
+  - Graph classes: [CGraphDense](http://research.project-10.de/dgmdoc/a01294.html) and auxiliary [CGraphDenseExt](http://research.project-10.de/dgmdoc/a01298.html) and [CGraphDenseKit](http://research.project-10.de/dgmdoc/a01302.html).
+  - Inference for the dense graphs [CInferDense](http://research.project-10.de/dgmdoc/a01366.html)
+  - Dense graph edge models [IEdgeModel](http://research.project-10.de/dgmdoc/a01350.html)
 - Graph extensions classes derived from [CGraphExt](http://research.project-10.de/dgmdoc/a01306.html), which significantly simplify building and filling the 2D graphical models used for image classification. In addition, with help of the [CGraphPairwiseExt](http://research.project-10.de/dgmdoc/a01330.html) class the training of the graph edges was also simplified in terms of the required user code.
 - Factory methods were added, which allow for creating objects of a library in a way such that it doesn’t have tight coupling with the class hierarchy of the library.
   - Graph and dependent objects factory [CGraphKit](http://research.project-10.de/dgmdoc/a01310.html)
@@ -28,9 +31,8 @@ member-variables and removing friend classes.
   - [CTrainEdge](http://research.project-10.de/dgmdoc/a01450.html)
   - [CDecode](http://research.project-10.de/dgmdoc/a01258.html), [CInfer](http://research.project-10.de/dgmdoc/a01358.html) and [CInferExact](http://research.project-10.de/dgmdoc/a01370.html)
   - [CPowell](http://research.project-10.de/dgmdoc/a01426.html)
-  - []()
+- Boost library was removed from the 3rdparty code. Subsequently CGraphBoost was moved to a separate branch.
  
-
 ### VIS Module
  - Visualization module now supports recently released glew v.2.1 
 
