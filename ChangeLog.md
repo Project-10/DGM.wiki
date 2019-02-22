@@ -3,7 +3,7 @@
 ## version: 1.7.0
 _February 2019_
 
-This is our grand winter release which includes __dense graphical models__, supports __Linux__, __OpenCV v.4.0__, __C++17__ and has many other new features. The library interface has also undergone changes as massive refactoring was performed. The main emphasis of refactoring was on simplifying the user code needed to initialize and use the basic library classes.
+This is our grand winter release which includes __dense graphical models__, supports __Linux__, __OpenCV v.4.0__, __C++17__ and has many other new features. The library interface has also undergone changes as massive refactoring was performed. The main emphasis of refactoring was on simplifying the user code needed to initialize and use the basic library classes. We have also started to monitor the quality of our code with [CodeFactor](https://www.codefactor.io) and got grade score __A__ (97,6%).
 
 ### Release highlights
 - 
@@ -13,6 +13,17 @@ This is our grand winter release which includes __dense graphical models__, supp
   - Advanced [Demo Param Estimation](http://research.project-10.de/dgmdoc/a01850.html) tutorial for using Powell search method. 
 
 ### DGM Module
+- Graph extensions classes derived from [CGraphExt](http://research.project-10.de/dgmdoc/a01306.html), which significantly simplify building and filling the 2D graphical models used for image classification. In addition, with help of the [CGraphPairwiseExt](http://research.project-10.de/dgmdoc/a01330.html) class the training of the graph edges was also simplified in terms of the required user code.
+- Factory methods were added, which allow for creating objects of a library in a way such that it doesn’t have tight coupling with the class hierarchy of the library.
+  - Graph and dependent objects factory [CGraphKit](http://research.project-10.de/dgmdoc/a01310.html)
+  - Node trainer factory [CTrainNode::create()](http://research.project-10.de/dgmdoc/a01478.html#a135c370f3e0494133d2f5f83ab8da474)
+  - Edge trainer factory [CTrainEdge::create()](http://research.project-10.de/dgmdoc/a01450.html#a16662e691fa73e9e6566c95c00360511)
+- Refactored classes (with subsequent change of the interface):
+  - Added default and optional __group id__ on adding new graph edge or arc
+  - [CGraphLayeredExt](http://research.project-10.de/dgmdoc/a01314.html) (renamed from CGraphLayered)
+  - [CTrainEdge](http://research.project-10.de/dgmdoc/a01450.html)
+  - [CInferExact](http://research.project-10.de/dgmdoc/a01370.html)
+  - [CPowell](http://research.project-10.de/dgmdoc/a01426.html)
 
 ### VIS Module
 
