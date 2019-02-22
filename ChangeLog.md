@@ -6,11 +6,14 @@ _February 2019_
 This is our grand winter release which includes __dense graphical models__, supports __Linux__, __OpenCV v.4.0__, __C++17__ and has many other new features. The library interface has also undergone changes as massive refactoring was performed. The main emphasis of refactoring was on simplifying the user code needed to initialize and use the basic library classes. We have also started to monitor the quality of our code with [CodeFactor](https://www.codefactor.io) and got grade score __A__ (97,6%).
 
 ### Release highlights
-- 
-- DGM is now C++17 library and requires C++17-compliant compiler.
+- DGM is now available for Linux (Ubuntu 18.04) operating system (many thanks to @Genj1n). 
+- DGM is now C++17 library and requires C++17-compliant compiler. However the roll-back to C++11 is straightforward.
+- DGM now supports recently released OpenCV v.4.0 (many thanks to @TechnikEmpire). The support of OpenCV v.3.4 is still present.
 - Two new tutorials:
   - [Demo Dense](http://research.project-10.de/dgmdoc/a01846.html) tutorial, which introduces new dense graphical models.
   - Advanced [Demo Param Estimation](http://research.project-10.de/dgmdoc/a01850.html) tutorial for using Powell search method. 
+- Almost 10 new tests were added
+- Boost library was removed from the 3rdparty code. Subsequently CGraphBoos was moved to a separate branch. 
 
 ### DGM Module
 - Graph extensions classes derived from [CGraphExt](http://research.project-10.de/dgmdoc/a01306.html), which significantly simplify building and filling the 2D graphical models used for image classification. In addition, with help of the [CGraphPairwiseExt](http://research.project-10.de/dgmdoc/a01330.html) class the training of the graph edges was also simplified in terms of the required user code.
@@ -18,14 +21,18 @@ This is our grand winter release which includes __dense graphical models__, supp
   - Graph and dependent objects factory [CGraphKit](http://research.project-10.de/dgmdoc/a01310.html)
   - Node trainer factory [CTrainNode::create()](http://research.project-10.de/dgmdoc/a01478.html#a135c370f3e0494133d2f5f83ab8da474)
   - Edge trainer factory [CTrainEdge::create()](http://research.project-10.de/dgmdoc/a01450.html#a16662e691fa73e9e6566c95c00360511)
-- Refactored classes (with subsequent change of the interface):
+- Refactored classes (with subsequent change of the interface). Refactoring mainly included substitution of pointers with references, raw pointers with smart pointers, protected member-variables with private
+member-variables and removing friend classes.
   - Added default and optional __group id__ on adding new graph edge or arc
-  - [CGraphLayeredExt](http://research.project-10.de/dgmdoc/a01314.html) (renamed from CGraphLayered)
+  - [CGraph](http://research.project-10.de/dgmdoc/a01282.html) and [CGraphLayeredExt](http://research.project-10.de/dgmdoc/a01314.html) (renamed from IGraph and CGraphLayered respectively)
   - [CTrainEdge](http://research.project-10.de/dgmdoc/a01450.html)
-  - [CInferExact](http://research.project-10.de/dgmdoc/a01370.html)
+  - [CDecode](http://research.project-10.de/dgmdoc/a01258.html), [CInfer](http://research.project-10.de/dgmdoc/a01358.html) and [CInferExact](http://research.project-10.de/dgmdoc/a01370.html)
   - [CPowell](http://research.project-10.de/dgmdoc/a01426.html)
+  - []()
+ 
 
 ### VIS Module
+ - Visualization module now supports recently released glew v.2.1 
 
 ## version: 1.6.0
 _July 2018_
