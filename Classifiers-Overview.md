@@ -11,4 +11,5 @@
 |OpenCV Artificial Neural Network|`CTrainNodeCvANN`|no|?|
 
 *It is possible to implement a sequential algorithm
+
 **It is possible to extend it up to 64-bit features
